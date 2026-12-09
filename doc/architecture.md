@@ -70,7 +70,7 @@ ph_sound scheme, each online sound object's update: update_snd_source -> the cat
 instrument use: play_guitar or play_harmonica -> play_instrument -> off: the addon's restore
   -> on: input off -> sound_object at master x the instrument volume -> the show motion -> a time event holsters after the track length
 dc_diegetic.on_game_start: update_snapshot -> the version line -> apply_hooks; update_snapshot again at actor_on_first_update, on_option_change, mcm_option_restore_default
-_dc_init.on_game_start: the xlibs and modded exes asserts -> the platform line to xray_*.log -> the update checks -> the trace on the tick after the first frame
+_dc_init.on_game_start: the xlibs and modded exes asserts -> the platform line to xray_*.log -> the update checks, unless Check for updates at launch is off -> the trace on the tick after the first frame
 ```
 
 - The holster time event returns true, which ends it, once the addon's `can_play_anim` allows the holster.

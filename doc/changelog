@@ -2,14 +2,14 @@
   A Development page with a reset, and clearer volume settings
     The volume settings now sit on a General page, and a new Development page holds the debug log and a reset to defaults.
     The new pages move where MCM stores each setting. Open Development after the update and reset every setting.
-    Other things you will notice. The mod checks for a newer version on each launch and names it at the foot of the MCM page and in a daily PDA message.
+    Other things you will notice. The mod checks for a newer version on each launch and names it at the foot of the MCM page.
 
   - Added a Development page with the debug log and a button that resets every setting to its default.
   - Changed the volume and pause labels to show their unit, and added a tooltip to each setting.
   - Fixed the guitar text, which named the campfire guitar where the mod controls the guitar you play.
 
-  - Added an update check. The mod asks GitHub for a newer release and shows it at the foot of the MCM page and in a daily PDA message.
-    Check for update on the Development page asks right away.
+  - Added an update check. The mod asks GitHub for a newer release and shows it at the foot of the MCM page.
+    Check for update on the Development page asks right away, and Check for updates at launch turns the check off.
   - Added Log level and Flush log each line to the Development page, as the other mods have.
 
 1.1.0

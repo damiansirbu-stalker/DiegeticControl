@@ -17,6 +17,7 @@ defaults = {
     debug_mode = false,
     log_level = "WARN",
     log_flush = false,
+    update_check = true,
 }
 
 local _key_to_tab = {
@@ -25,6 +26,7 @@ local _key_to_tab = {
     log_flush = "development",
     btn_reset_all = "development",
     btn_update_check = "development",
+    update_check = "development",
 }
 
 local function build_path(key)
@@ -132,6 +134,7 @@ function on_mcm_load()
                 {"ERROR", "error"}, {"WARN", "warn"}, {"INFO", "info"}, {"DEBUG", "debug"},
             }},
             {id = "log_flush", type = "check", val = 1, def = false},
+            {id = "update_check", type = "check", val = 1, def = true},
 
             {id = "div_reset", type = "line"},
             {id = "warn_reset", type = "desc", text = "ui_mcm_dc_development_reset_warning", clr = {255, 240, 200, 80}},
