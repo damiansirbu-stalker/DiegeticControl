@@ -1,0 +1,4 @@
+summary   A diegetic audio mixer for STALKER Anomaly: per-source volume for radios, megaphones, guitar, and harmonica, each with its own toggle and pause, plus a master, live through MCM. Turn Duty propaganda down without touching the ambience. Inert when a source is absent. Engine-native, save-safe.
+motto     none
+keywords  diegetic control, per-source volume, live control, inert when absent  (Damian 2026-09-19)
+essence   The volume knob the game never had. Per-source control of in-world sound.
