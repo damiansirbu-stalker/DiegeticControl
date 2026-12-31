@@ -12,6 +12,9 @@
     Check for update on the Development page asks right away, and Check for updates at launch turns the check off.
   - Added Log level and Flush log each line to the Development page, as the other mods have.
 
+  MCM
+    - Fixed a changed MCM option taking effect only at the next change in the parts of the mod that react to it at once (needs xlibs 1.10.2).
+
 1.1.0
   The DiegeticControl name, a new MCM banner and the xlibs 1.9.0 floor
     AlifeDiegetic is now DiegeticControl, part of the Diegetic sound family, with a new MCM banner and a separate diegeticcontrol.log.
