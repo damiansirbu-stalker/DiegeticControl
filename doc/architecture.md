@@ -35,7 +35,7 @@ instrument item use (Guitar Animation addon) -> play_guitar or play_harmonica, r
 
 ## Principles
 
-- Compose, never override. The mod patches functions at `on_game_start` and ships no vanilla or addon file.
+- Compose over the base layer. The mod patches functions at `on_game_start` and ships no vanilla or addon file.
 - Inert without the target. A missing `ph_sound` logs a WARN line and leaves radios and megaphones alone. A missing addon leaves its instrument unpatched.
 - No MCM read on the update path. The wrapper reads the snapshot, and the snapshot refreshes on a settings event.
 

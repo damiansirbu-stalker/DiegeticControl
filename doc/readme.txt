@@ -39,7 +39,7 @@ Collaborations:
 
 [ Hero image: diegeticcontrol-hero.gif - per-source control of in-world sound ]
 
-My work is free and open source, ships in most modpacks, and integrates with established projects.
+My work is free and open source, comes in most modpacks, and integrates with established projects.
 An organized group copies my work, defames, impersonates and review-bombs me across platforms.
 You can help with a review, a rating, a proper bug report, or a coffee on Ko-fi: https://ko-fi.com/damiansirbu
 
@@ -95,8 +95,8 @@ Configuration:
 All settings sit on the DiegeticControl page in MCM, and they start at the game's own volume and timing.
 
 Compatibility:
-Depends only on xlibs. Install and uninstall mid-save work. Tested: Anomaly 1.5.3, GAMMA, EFP, Zona, Forgotten Zone.
-Everything else coexists, as long as it extends X-Ray and Anomaly and never overrides them.
+Needs xlibs only. Add or remove mid-save. Tested: Anomaly 1.5.3, GAMMA, EFP, Zona, Forgotten Zone.
+Everything else coexists, as long as it extends X-Ray and Anomaly and leaves their files in place.
 
 How It Is Built:
 
@@ -118,7 +118,7 @@ Altogolik provided support, ideas, and source materials.
 
 Usage and License:
   Modpacks: allowed and encouraged. Keep the readme and license files.
-  Addons, patches, integrations: allowed. Credit "DiegeticControl by Damian Sirbu" visibly on your mod page.
+  Addons, patches and integrations are allowed with visible credit.
   Reproducing the implementation in other software: not allowed, even with credit.
   The full license is in the LICENSE file and on GitHub.
 
